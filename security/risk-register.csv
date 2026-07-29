@@ -1,0 +1,7 @@
+RiskId,Risk,Impact,Likelihood,Control,OwnerRole,ReviewCycle,Status
+R-001,Account takeover,High,Medium,MFA and Conditional Access with monitored emergency access,IT Owner,Quarterly,Planned
+R-002,Unmanaged device accesses sensitive data,High,Medium,Device compliance and application access controls,Security Owner,Monthly,Planned
+R-003,Ransomware affects shared data,Critical,Medium,Endpoint protection plus isolated tested backups,IT Owner,Monthly,Planned
+R-004,Guest network reaches corporate services,High,Low,Firewall segmentation and client isolation,Network Owner,Quarterly,Planned
+R-005,Former employee retains access,High,Medium,Approved leaver workflow and access review,People and IT,Per event,Planned
+R-006,Single administrator dependency,Medium,Medium,Documented procedures and delegated backup administrator,Business Owner,Quarterly,Planned
