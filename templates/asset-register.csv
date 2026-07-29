@@ -1,0 +1,2 @@
+AssetTag,SerialNumber,DeviceType,Manufacturer,Model,AssignedUser,Department,Location,Ownership,PurchaseDate,WarrantyEnd,ManagementState,EncryptionState,LastSeenUtc,Status
+DEMO-001,SYNTHETIC-001,Laptop,Example Vendor,Business Model,lab.user@contoso.example,Finance,Berlin,Corporate,2026-01-15,2029-01-15,Managed,Enabled,2026-07-29T06:00:00Z,Active
